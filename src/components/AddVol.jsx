@@ -1,5 +1,6 @@
 import axios from "axios";
 import React, { useState } from "react";
+import NaviBar from "./NaviBar";
 
 
 const AddVol = () => {
@@ -63,7 +64,7 @@ const AddVol = () => {
 
   return (
     <div>
-
+<NaviBar/>
      
 
       <div className="container mt-4">
